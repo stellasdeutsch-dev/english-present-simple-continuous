@@ -12,7 +12,7 @@
 <title>Present Simple и Present Continuous: сетка и прямой эфир | Dias English</title>
 <link rel="preload" href="assets/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/tektur-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibmplexmono-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face {
   font-family: 'Manrope';
   font-style: normal;
@@ -27,24 +27,6 @@
   font-weight: 400 800;
   font-display: swap;
   src: url(assets/fonts/manrope-latin.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Tektur';
-  font-style: normal;
-  font-weight: 500 800;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url(assets/fonts/tektur-cyrillic.woff2) format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-@font-face {
-  font-family: 'Tektur';
-  font-style: normal;
-  font-weight: 500 800;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url(assets/fonts/tektur-latin.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
@@ -63,6 +45,38 @@
   src: url(assets/fonts/unbounded-latin.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexmono-500-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexmono-500-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexmono-700-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexmono-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 </style>
 <script defer src="assets/gsap-bundle.min.js"></script>
 
@@ -74,7 +88,7 @@
   --tally:#FFC21A; --ok:#1B7F45; --bad:#D3241C;
   --studio:#161920; --studio-2:#21252E; --screen:#0C0E12; --chalk:#EEF1F6; --chalk-2:#B4BBC8;
   --r:14px; --gut:20px; --max:1180px;
-  --disp:'Unbounded', 'Arial Black', sans-serif; --body:'Manrope', 'Segoe UI', sans-serif; --mono:'Tektur', 'Consolas', monospace;
+  --disp:'Unbounded', 'Arial Black', sans-serif; --body:'Manrope', 'Segoe UI', sans-serif; --mono:'IBM Plex Mono', 'Consolas', monospace;
 }
 .dark{ --simple:#9DB8FF; --simple-t:#1E2A45; --live:#FF7A6E; --live-t:#3E1C1A; --line:#363C48; --ink-2:var(--chalk-2); --ok:#7EDCA3; --bad:#FF7A6E; color:var(--chalk); background:var(--studio); }
 *,*::before,*::after{box-sizing:border-box}
@@ -198,7 +212,7 @@ mark.mk{background:var(--tally);color:var(--ink);padding:0 .2em;border-radius:4p
 .live-scene .ic{width:44px;height:44px}
 .mon[data-ch="2"] .live-scene{animation:breathe 2.4s ease-in-out infinite}
 @keyframes breathe{50%{scale:1.06}}
-.lower small{display:inline-block;background:#D3241C;color:#fff;font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.06em;padding:4px 8px;border-radius:4px 4px 0 0}
+.lower small{display:inline-block;background:#D3241C;color:#fff;font-family:var(--mono);font-weight:700;font-size:12px;padding:4px 8px;border-radius:4px 4px 0 0}
 .lower b{display:block;background:#fff;color:var(--ink);padding:10px 12px;border-radius:0 6px 6px 6px;font-size:18px;line-height:1.3}
 .bars{position:absolute;inset:0;display:grid;grid-template-columns:repeat(7,1fr);opacity:0;visibility:hidden;pointer-events:none}
 .bars i:nth-child(1){background:#C0C0C0}.bars i:nth-child(2){background:#C0C000}.bars i:nth-child(3){background:#00C0C0}.bars i:nth-child(4){background:#00C000}.bars i:nth-child(5){background:#C000C0}.bars i:nth-child(6){background:#C00000}.bars i:nth-child(7){background:#0000C0}
@@ -257,7 +271,7 @@ mark.mk{background:var(--tally);color:var(--ink);padding:0 .2em;border-radius:4p
 @media (min-width:768px){ .chan{padding:36px 32px} }
 .chan.cs{background:var(--simple)}
 .chan.cc{background:#C81F18}
-.chan-hd{display:flex;align-items:center;justify-content:space-between;gap:12px;font-family:var(--mono);font-weight:700;font-size:14px;letter-spacing:.04em}
+.chan-hd{display:flex;align-items:center;justify-content:space-between;gap:12px;font-family:var(--mono);font-weight:700;font-size:14px}
 .chan-hd .ic{width:28px;height:28px}
 .chan h3{font-size:clamp(24px,3.2vw,32px);line-height:1.15}
 .chan p{margin:0;font-size:18px;line-height:1.5}
@@ -403,7 +417,7 @@ mark.mk{background:var(--tally);color:var(--ink);padding:0 .2em;border-radius:4p
 .censor{margin-top:24px;background:#0E1015;border-radius:18px;padding:24px 20px;display:grid;gap:16px;align-items:center;position:relative;overflow:hidden}
 @media (min-width:768px){ .censor{grid-template-columns:1fr auto 1fr;padding:28px} }
 .censor .side{display:flex;flex-direction:column;gap:6px}
-.censor .side small{font-family:var(--mono);font-weight:700;font-size:12px;color:var(--chalk-2);letter-spacing:.06em}
+.censor .side small{font-family:var(--mono);font-weight:700;font-size:14px;color:var(--chalk-2)}
 .censor .side b{font-size:24px;line-height:1.3}
 .censor .bad{color:#FF8A7F;position:relative;width:fit-content}
 .censor .bad::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:3px;background:#FF8A7F;border-radius:2px;transform-origin:0 50%;transform:scaleX(var(--cut,1));transition:transform .45s .15s}
@@ -411,7 +425,7 @@ mark.mk{background:var(--tally);color:var(--ink);padding:0 .2em;border-radius:4p
 .censor .arrow{color:var(--chalk-2);justify-self:center}
 .censor .arrow .ic{width:28px;height:28px}
 @media (max-width:767px){ .censor .arrow .ic{rotate:90deg} }
-.stamp{position:absolute;right:16px;top:14px;border:3px solid #FF7A6E;color:#FF7A6E;font-family:var(--mono);font-weight:800;font-size:14px;letter-spacing:.06em;padding:6px 10px;border-radius:6px;rotate:-8deg}
+.stamp{position:absolute;right:16px;top:14px;border:3px solid #FF7A6E;color:#FF7A6E;font-family:var(--mono);font-weight:700;font-size:14px;padding:6px 10px;border-radius:6px;rotate:-8deg}
 .censor .ru{grid-column:1/-1;margin:0;font-size:16px;color:var(--chalk-2)}
 .think{margin-top:40px}
 
@@ -524,7 +538,7 @@ mark.mk{background:var(--tally);color:var(--ink);padding:0 .2em;border-radius:4p
 .qx .ic{margin-top:3px;color:var(--ink)}
 .qnext{margin-top:16px}
 .qres{text-align:center;padding:12px 0}
-.qres .score{font-family:var(--mono);font-weight:800;font-size:72px;line-height:1;display:inline-flex;align-items:center;gap:14px}
+.qres .score{font-family:var(--mono);font-weight:700;font-size:72px;line-height:1;display:inline-flex;align-items:center;gap:14px}
 .qres .score .ic{width:48px;height:48px;color:var(--tally)}
 .qres .btns{justify-content:center;margin-top:20px}
 .conf{position:absolute;left:50%;top:40%;width:10px;height:14px;border-radius:2px;pointer-events:none}
@@ -532,7 +546,7 @@ mark.mk{background:var(--tally);color:var(--ink);padding:0 .2em;border-radius:4p
 /* перерыв */
 .techbreak{display:grid;grid-template-columns:repeat(7,1fr);height:56px}
 .techbreak i:nth-child(1){background:#C0C0C0}.techbreak i:nth-child(2){background:#C0C000}.techbreak i:nth-child(3){background:#00C0C0}.techbreak i:nth-child(4){background:#00C000}.techbreak i:nth-child(5){background:#C000C0}.techbreak i:nth-child(6){background:#C00000}.techbreak i:nth-child(7){background:#0000C0}
-.techbreak-cap{background:var(--studio);color:var(--chalk);text-align:center;font-family:var(--mono);font-weight:700;font-size:14px;letter-spacing:.06em;padding:12px var(--gut)}
+.techbreak-cap{background:var(--studio);color:var(--chalk);text-align:center;font-family:var(--mono);font-weight:700;font-size:14px;padding:12px var(--gut)}
 
 /* шпаргалка */
 .prompter{display:grid;gap:16px;margin-bottom:40px}
@@ -657,6 +671,7 @@ p,li,dd,dt,blockquote,figcaption,td,th,label,small,.typo-text{text-wrap-style:pr
 })();
 </script>
 <!--/TYPO-->
+
 
 
 
@@ -794,7 +809,7 @@ p,li,dd,dt,blockquote,figcaption,td,th,label,small,.typo-text{text-wrap-style:pr
           <div class="v-live">
             <span class="tag tc"><i></i>LIVE</span>
             <div class="live-scene"><svg class="ic" id="liveIc"><use href="#i-coffee"/></svg></div>
-            <div class="lower"><small>СЕЙЧАС</small><b lang="en" id="liveEn">I'm drinking coffee right now.</b></div>
+            <div class="lower"><small>Сейчас</small><b lang="en" id="liveEn">I'm drinking coffee right now.</b></div>
           </div>
           <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
         </div>
@@ -869,14 +884,14 @@ p,li,dd,dt,blockquote,figcaption,td,th,label,small,.typo-text{text-wrap-style:pr
     <p class="lede rv">Эти времена путают, потому что переводят слова, а смысл теряют. Выбор времени это твоё отношение к ситуации. Ты говоришь про фундамент? Или про момент?</p>
     <div class="chans">
       <article class="chan cs rv">
-        <div class="chan-hd"><span>КАНАЛ 1 · СЕТКА</span><svg class="ic"><use href="#i-calendar-clock"/></svg></div>
+        <div class="chan-hd"><span>Канал 1 · сетка</span><svg class="ic"><use href="#i-calendar-clock"/></svg></div>
         <h3 lang="en">Present Simple</h3>
         <p>Привычки, расписания, факты. Твоя жизнь.</p>
         <div class="formula" lang="en"><span>I / you / we / they + V</span><span>he / she / it + V-s</span></div>
         <div class="chips" lang="en"><span>always</span><span>usually</span><span>often</span><span>every day</span><span>on Mondays</span><span>never</span></div>
       </article>
       <article class="chan cc rv">
-        <div class="chan-hd"><span>КАНАЛ 2 · LIVE</span><svg class="ic"><use href="#i-video"/></svg></div>
+        <div class="chan-hd"><span>Канал 2 · LIVE</span><svg class="ic"><use href="#i-video"/></svg></div>
         <h3 lang="en">Present Continuous</h3>
         <p>То, что сейчас, временно или уже запланировано. Твой вечер.</p>
         <div class="formula" lang="en"><span>I am + V-ing</span><span>he / she / it is + V-ing</span><span>you / we / they are + V-ing</span></div>
@@ -1039,10 +1054,10 @@ p,li,dd,dt,blockquote,figcaption,td,th,label,small,.typo-text{text-wrap-style:pr
       <div class="ngrp rv"><h3><svg class="ic"><use href="#i-package"/></svg>Владение и состав</h3><div class="vchips" lang="en"><button type="button" class="vchip" data-v="consist">consist</button><button type="button" class="vchip" data-v="contain">contain</button><button type="button" class="vchip" data-v="possess">possess</button></div></div>
     </div>
     <div class="censor rv" id="censor">
-      <span class="stamp">НЕ В ЭФИР</span>
-      <div class="side"><small>ХОЧЕТСЯ СКАЗАТЬ</small><b class="bad" lang="en" id="cBad">He is knowing a bit about cars.</b></div>
+      <span class="stamp">Не в эфир</span>
+      <div class="side"><small>Хочется сказать</small><b class="bad" lang="en" id="cBad">He is knowing a bit about cars.</b></div>
       <span class="arrow"><svg class="ic"><use href="#i-arrow-right"/></svg></span>
-      <div class="side"><small>ПРАВИЛЬНО</small><b class="good" lang="en" id="cGood">He knows a bit about cars.</b></div>
+      <div class="side"><small>Правильно</small><b class="good" lang="en" id="cGood">He knows a bit about cars.</b></div>
       <p class="ru" id="cRu">Он просто знает. И всё. Нажми любой глагол выше.</p>
     </div>
     <div class="think">
@@ -1092,11 +1107,11 @@ p,li,dd,dt,blockquote,figcaption,td,th,label,small,.typo-text{text-wrap-style:pr
     <p class="lede rv">Билеты куплены? Столик забронирован? Тогда Continuous. Хотелка закончилась, процесс запущен. А вот расписание поездов и музеев остаётся в сетке.</p>
     <div class="promos">
       <article class="promo rv">
-        <div class="promo-hd"><span>АНОНС · NEXT WEEK</span><span class="tag tc"><i></i>LIVE</span></div>
+        <div class="promo-hd"><span>Анонс · next week</span><span class="tag tc"><i></i>LIVE</span></div>
         <div class="promo-bd"><b lang="en">Carly <span class="c">is taking</span> a break next week.</b><p>Она уже договорилась с начальником. Тур куплен. Чемоданы собраны. Это план.</p><div class="row"><svg class="ic"><use href="#i-plane"/></svg><button type="button" class="say" data-say="Carly is taking a break next week." aria-label="Послушать"><svg class="ic"><use href="#i-volume-2"/></svg></button></div></div>
       </article>
       <article class="promo rv">
-        <div class="promo-hd"><span>АНОНС · SATURDAY</span><span class="tag tc"><i></i>LIVE</span></div>
+        <div class="promo-hd"><span>Анонс · Saturday</span><span class="tag tc"><i></i>LIVE</span></div>
         <div class="promo-bd"><b lang="en"><span class="c">Are</span> you <span class="c">coming</span> to my party?</b><p>Ты уже в пути? Или хотя&nbsp;бы рубашку выбрал?</p><div class="row"><svg class="ic"><use href="#i-party-popper"/></svg><button type="button" class="say" data-say="Are you coming to my party?" aria-label="Послушать"><svg class="ic"><use href="#i-volume-2"/></svg></button></div></div>
       </article>
     </div>
@@ -1162,7 +1177,7 @@ p,li,dd,dt,blockquote,figcaption,td,th,label,small,.typo-text{text-wrap-style:pr
 </section>
 
 <div class="techbreak" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<p class="techbreak-cap">ТЕХНИЧЕСКИЙ ПЕРЕРЫВ. ДАЛЬШЕ ТЕСТ</p>
+<p class="techbreak-cap">Технический перерыв. Дальше тест</p>
 
 <!-- QUIZ -->
 <section id="quiz" data-live="тест">
